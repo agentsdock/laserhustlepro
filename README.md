@@ -1,5 +1,7 @@
 # Laser Hustle Pro
 
+Live site: https://laserhustlepro.com
+
 Pure static site plus an automated content pipeline for `laserhustlepro.com`.
 
 The site follows the same basic shape as `homehydrolab`: static directories with `index.html`, shared CSS in `styles/site.css`, and a tiny script in `scripts/site.js`. Cloudflare Pages can deploy the repository directly with no build step.
