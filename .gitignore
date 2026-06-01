@@ -1,4 +1,9 @@
 .env
 node_modules
-outputs/*.log
+
+# pipeline outputs — not part of the static site
+outputs/
+data/latest-run.json
+data/articles/
+
 .DS_Store
