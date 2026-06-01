@@ -1,0 +1,69 @@
+{
+  "site": {
+    "name": "Laser Hustle Pro",
+    "domain": "laserhustlepro.com",
+    "baseUrl": "https://laserhustlepro.com",
+    "tagline": "Beginner laser engraving business guides, tool updates, and source-curated opportunities.",
+    "language": "en",
+    "ownerRole": "editor, not hands-on laser machine tester"
+  },
+  "automation": {
+    "market": "us_en",
+    "maxSearchResultsPerQuery": 6,
+    "maxKeywordsPerRun": 24,
+    "maxArticlesPerRun": 2,
+    "minOpportunityScore": 70,
+    "articleOutputDir": "articles",
+    "registryPath": "data/article-registry.json"
+  },
+  "discoveryQueries": [
+    "xTool new laser engraver release 2026",
+    "LightBurn release notes new feature laser 2026",
+    "Glowforge new product laser engraver 2026",
+    "laser engraving side hustle profitable 2026",
+    "AI SVG laser engraving workflow",
+    "laser engraving pricing calculator",
+    "laser engraving products to sell Etsy",
+    "ComMarker new laser engraver 2026"
+  ],
+  "seedFeatures": [
+    {
+      "brand": "xTool",
+      "featureName": "xTool M2 color craft laser",
+      "whyItMatters": "New product and color craft angle may create fresh beginner search demand.",
+      "sourceUrl": "https://www.xtool.com/"
+    },
+    {
+      "brand": "LightBurn",
+      "featureName": "LightBurn 2.1 Quick Nest",
+      "whyItMatters": "Software feature searches often need tutorials, explainers, and troubleshooting pages.",
+      "sourceUrl": "https://lightburnsoftware.com/"
+    },
+    {
+      "brand": "LightBurn",
+      "featureName": "LightBurn EZCad3 support",
+      "whyItMatters": "Niche software compatibility terms can be low competition.",
+      "sourceUrl": "https://lightburnsoftware.com/"
+    },
+    {
+      "brand": "Laser Business",
+      "featureName": "laser engraving pricing calculator",
+      "whyItMatters": "High-utility business page that can later become a tool or lead magnet.",
+      "sourceUrl": "https://laserhustlepro.com/"
+    },
+    {
+      "brand": "AI Workflow",
+      "featureName": "AI prompts for laser engraving designs",
+      "whyItMatters": "Connects AI search demand with the laser engraving niche.",
+      "sourceUrl": "https://laserhustlepro.com/"
+    }
+  ],
+  "editorialRules": [
+    "Do not claim hands-on testing unless a real test log exists.",
+    "Do not pretend to be an official brand, manufacturer, university, or certification body.",
+    "Use official pages, release notes, manuals, pricing pages, and support docs for factual claims.",
+    "Use Reddit, forums, YouTube, and marketplaces as demand signals, not final authority.",
+    "Keep safety, materials, fumes, and settings advice cautious and source-backed.",
+    "Always include an Updated date and source list on generated articles."
+  ]
+}

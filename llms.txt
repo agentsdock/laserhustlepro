@@ -1,0 +1,14 @@
+# Laser Hustle Pro
+
+Beginner laser engraving business guides, tool updates, and source-curated opportunities.
+
+Generated pages should be treated as source-curated research summaries unless a page clearly states hands-on testing was completed.
+
+Key pages:
+- https://laserhustlepro.com/
+- https://laserhustlepro.com/articles/
+- https://laserhustlepro.com/methodology/
+
+Recent generated articles:
+- https://laserhustlepro.com/articles/xtool-m2-color-craft-laser-explained/ - xTool M2 Color Craft Laser Explained
+- https://laserhustlepro.com/articles/xtool-m2-color-craft-laser-tutorial/ - xTool M2 Color Craft Laser Tutorial

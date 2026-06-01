@@ -1,0 +1,1676 @@
+{
+  "mode": "mock",
+  "startedAt": "2026-05-29T09:41:29.114Z",
+  "sources": [
+    {
+      "query": "LightBurn release notes new feature laser",
+      "title": "LightBurn release notes",
+      "url": "https://lightburnsoftware.com/",
+      "snippet": "Official LightBurn pages and release notes are used to confirm software versions and feature names.",
+      "sourceType": "official",
+      "discoveredAt": "2026-05-29"
+    },
+    {
+      "query": "laser engraving pricing calculator",
+      "title": "Laser engraving pricing discussions",
+      "url": "https://laserhustlepro.com/",
+      "snippet": "Pricing pages should explain labor, machine time, material cost, design fees, and margin without pretending there is one universal price.",
+      "sourceType": "internal_seed",
+      "discoveredAt": "2026-05-29"
+    }
+  ],
+  "features": [
+    {
+      "brand": "xTool",
+      "featureName": "xTool M2 color craft laser",
+      "whyItMatters": "New product and color craft angle may create fresh beginner search demand.",
+      "sourceUrl": "https://www.xtool.com/"
+    },
+    {
+      "brand": "LightBurn",
+      "featureName": "LightBurn 2.1 Quick Nest",
+      "whyItMatters": "Software feature searches often need tutorials, explainers, and troubleshooting pages.",
+      "sourceUrl": "https://lightburnsoftware.com/"
+    },
+    {
+      "brand": "LightBurn",
+      "featureName": "LightBurn EZCad3 support",
+      "whyItMatters": "Niche software compatibility terms can be low competition.",
+      "sourceUrl": "https://lightburnsoftware.com/"
+    },
+    {
+      "brand": "Laser Business",
+      "featureName": "laser engraving pricing calculator",
+      "whyItMatters": "High-utility business page that can later become a tool or lead magnet.",
+      "sourceUrl": "https://laserhustlepro.com/"
+    },
+    {
+      "brand": "AI Workflow",
+      "featureName": "AI prompts for laser engraving designs",
+      "whyItMatters": "Connects AI search demand with the laser engraving niche.",
+      "sourceUrl": "https://laserhustlepro.com/"
+    }
+  ],
+  "keywords": [
+    {
+      "rootKeyword": "xTool M2 color craft laser",
+      "brand": "xTool",
+      "featureName": "xTool M2 color craft laser",
+      "keyword": "xTool M2 color craft laser explained",
+      "searchIntent": "feature explainer",
+      "pageType": "new_feature_explainer",
+      "whyPossibleOpportunity": "New product and color craft angle may create fresh beginner search demand."
+    },
+    {
+      "rootKeyword": "xTool M2 color craft laser",
+      "brand": "xTool",
+      "featureName": "xTool M2 color craft laser",
+      "keyword": "xTool M2 color craft laser tutorial",
+      "searchIntent": "tutorial",
+      "pageType": "tutorial",
+      "whyPossibleOpportunity": "New product and color craft angle may create fresh beginner search demand."
+    },
+    {
+      "rootKeyword": "xTool M2 color craft laser",
+      "brand": "xTool",
+      "featureName": "xTool M2 color craft laser",
+      "keyword": "xTool M2 color craft laser for beginners",
+      "searchIntent": "beginner guide",
+      "pageType": "business_guide",
+      "whyPossibleOpportunity": "New product and color craft angle may create fresh beginner search demand."
+    },
+    {
+      "rootKeyword": "xTool M2 color craft laser",
+      "brand": "xTool",
+      "featureName": "xTool M2 color craft laser",
+      "keyword": "xTool M2 color craft laser not working",
+      "searchIntent": "troubleshooting",
+      "pageType": "troubleshooting",
+      "whyPossibleOpportunity": "New product and color craft angle may create fresh beginner search demand."
+    },
+    {
+      "rootKeyword": "xTool M2 color craft laser",
+      "brand": "xTool",
+      "featureName": "xTool M2 color craft laser",
+      "keyword": "xTool M2 color craft laser pricing",
+      "searchIntent": "pricing",
+      "pageType": "pricing",
+      "whyPossibleOpportunity": "New product and color craft angle may create fresh beginner search demand."
+    },
+    {
+      "rootKeyword": "xTool M2 color craft laser",
+      "brand": "xTool",
+      "featureName": "xTool M2 color craft laser",
+      "keyword": "xTool M2 color craft laser vs alternatives",
+      "searchIntent": "comparison",
+      "pageType": "comparison",
+      "whyPossibleOpportunity": "New product and color craft angle may create fresh beginner search demand."
+    },
+    {
+      "rootKeyword": "LightBurn 2.1 Quick Nest",
+      "brand": "LightBurn",
+      "featureName": "LightBurn 2.1 Quick Nest",
+      "keyword": "LightBurn 2.1 Quick Nest explained",
+      "searchIntent": "feature explainer",
+      "pageType": "new_feature_explainer",
+      "whyPossibleOpportunity": "Software feature searches often need tutorials, explainers, and troubleshooting pages."
+    },
+    {
+      "rootKeyword": "LightBurn 2.1 Quick Nest",
+      "brand": "LightBurn",
+      "featureName": "LightBurn 2.1 Quick Nest",
+      "keyword": "LightBurn 2.1 Quick Nest tutorial",
+      "searchIntent": "tutorial",
+      "pageType": "tutorial",
+      "whyPossibleOpportunity": "Software feature searches often need tutorials, explainers, and troubleshooting pages."
+    },
+    {
+      "rootKeyword": "LightBurn 2.1 Quick Nest",
+      "brand": "LightBurn",
+      "featureName": "LightBurn 2.1 Quick Nest",
+      "keyword": "LightBurn 2.1 Quick Nest for beginners",
+      "searchIntent": "beginner guide",
+      "pageType": "business_guide",
+      "whyPossibleOpportunity": "Software feature searches often need tutorials, explainers, and troubleshooting pages."
+    },
+    {
+      "rootKeyword": "LightBurn 2.1 Quick Nest",
+      "brand": "LightBurn",
+      "featureName": "LightBurn 2.1 Quick Nest",
+      "keyword": "LightBurn 2.1 Quick Nest not working",
+      "searchIntent": "troubleshooting",
+      "pageType": "troubleshooting",
+      "whyPossibleOpportunity": "Software feature searches often need tutorials, explainers, and troubleshooting pages."
+    },
+    {
+      "rootKeyword": "LightBurn 2.1 Quick Nest",
+      "brand": "LightBurn",
+      "featureName": "LightBurn 2.1 Quick Nest",
+      "keyword": "LightBurn 2.1 Quick Nest pricing",
+      "searchIntent": "pricing",
+      "pageType": "pricing",
+      "whyPossibleOpportunity": "Software feature searches often need tutorials, explainers, and troubleshooting pages."
+    },
+    {
+      "rootKeyword": "LightBurn 2.1 Quick Nest",
+      "brand": "LightBurn",
+      "featureName": "LightBurn 2.1 Quick Nest",
+      "keyword": "LightBurn 2.1 Quick Nest vs alternatives",
+      "searchIntent": "comparison",
+      "pageType": "comparison",
+      "whyPossibleOpportunity": "Software feature searches often need tutorials, explainers, and troubleshooting pages."
+    },
+    {
+      "rootKeyword": "LightBurn EZCad3 support",
+      "brand": "LightBurn",
+      "featureName": "LightBurn EZCad3 support",
+      "keyword": "LightBurn EZCad3 support explained",
+      "searchIntent": "feature explainer",
+      "pageType": "new_feature_explainer",
+      "whyPossibleOpportunity": "Niche software compatibility terms can be low competition."
+    },
+    {
+      "rootKeyword": "LightBurn EZCad3 support",
+      "brand": "LightBurn",
+      "featureName": "LightBurn EZCad3 support",
+      "keyword": "LightBurn EZCad3 support tutorial",
+      "searchIntent": "tutorial",
+      "pageType": "tutorial",
+      "whyPossibleOpportunity": "Niche software compatibility terms can be low competition."
+    },
+    {
+      "rootKeyword": "LightBurn EZCad3 support",
+      "brand": "LightBurn",
+      "featureName": "LightBurn EZCad3 support",
+      "keyword": "LightBurn EZCad3 support for beginners",
+      "searchIntent": "beginner guide",
+      "pageType": "business_guide",
+      "whyPossibleOpportunity": "Niche software compatibility terms can be low competition."
+    },
+    {
+      "rootKeyword": "LightBurn EZCad3 support",
+      "brand": "LightBurn",
+      "featureName": "LightBurn EZCad3 support",
+      "keyword": "LightBurn EZCad3 support not working",
+      "searchIntent": "troubleshooting",
+      "pageType": "troubleshooting",
+      "whyPossibleOpportunity": "Niche software compatibility terms can be low competition."
+    },
+    {
+      "rootKeyword": "LightBurn EZCad3 support",
+      "brand": "LightBurn",
+      "featureName": "LightBurn EZCad3 support",
+      "keyword": "LightBurn EZCad3 support pricing",
+      "searchIntent": "pricing",
+      "pageType": "pricing",
+      "whyPossibleOpportunity": "Niche software compatibility terms can be low competition."
+    },
+    {
+      "rootKeyword": "LightBurn EZCad3 support",
+      "brand": "LightBurn",
+      "featureName": "LightBurn EZCad3 support",
+      "keyword": "LightBurn EZCad3 support vs alternatives",
+      "searchIntent": "comparison",
+      "pageType": "comparison",
+      "whyPossibleOpportunity": "Niche software compatibility terms can be low competition."
+    },
+    {
+      "rootKeyword": "laser engraving pricing calculator",
+      "brand": "Laser Business",
+      "featureName": "laser engraving pricing calculator",
+      "keyword": "laser engraving pricing calculator explained",
+      "searchIntent": "feature explainer",
+      "pageType": "new_feature_explainer",
+      "whyPossibleOpportunity": "High-utility business page that can later become a tool or lead magnet."
+    },
+    {
+      "rootKeyword": "laser engraving pricing calculator",
+      "brand": "Laser Business",
+      "featureName": "laser engraving pricing calculator",
+      "keyword": "laser engraving pricing calculator tutorial",
+      "searchIntent": "tutorial",
+      "pageType": "tutorial",
+      "whyPossibleOpportunity": "High-utility business page that can later become a tool or lead magnet."
+    },
+    {
+      "rootKeyword": "laser engraving pricing calculator",
+      "brand": "Laser Business",
+      "featureName": "laser engraving pricing calculator",
+      "keyword": "laser engraving pricing calculator for beginners",
+      "searchIntent": "beginner guide",
+      "pageType": "business_guide",
+      "whyPossibleOpportunity": "High-utility business page that can later become a tool or lead magnet."
+    },
+    {
+      "rootKeyword": "laser engraving pricing calculator",
+      "brand": "Laser Business",
+      "featureName": "laser engraving pricing calculator",
+      "keyword": "laser engraving pricing calculator not working",
+      "searchIntent": "troubleshooting",
+      "pageType": "troubleshooting",
+      "whyPossibleOpportunity": "High-utility business page that can later become a tool or lead magnet."
+    },
+    {
+      "rootKeyword": "laser engraving pricing calculator",
+      "brand": "Laser Business",
+      "featureName": "laser engraving pricing calculator",
+      "keyword": "laser engraving pricing calculator pricing",
+      "searchIntent": "pricing",
+      "pageType": "pricing",
+      "whyPossibleOpportunity": "High-utility business page that can later become a tool or lead magnet."
+    },
+    {
+      "rootKeyword": "laser engraving pricing calculator",
+      "brand": "Laser Business",
+      "featureName": "laser engraving pricing calculator",
+      "keyword": "laser engraving pricing calculator vs alternatives",
+      "searchIntent": "comparison",
+      "pageType": "comparison",
+      "whyPossibleOpportunity": "High-utility business page that can later become a tool or lead magnet."
+    }
+  ],
+  "analyses": [
+    {
+      "keyword": {
+        "rootKeyword": "xTool M2 color craft laser",
+        "brand": "xTool",
+        "featureName": "xTool M2 color craft laser",
+        "keyword": "xTool M2 color craft laser explained",
+        "searchIntent": "feature explainer",
+        "pageType": "new_feature_explainer",
+        "whyPossibleOpportunity": "New product and color craft angle may create fresh beginner search demand."
+      },
+      "allintitle": {
+        "query": "allintitle:\"xTool M2 color craft laser explained\"",
+        "count": 84,
+        "competition": "very_low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "xTool M2 color craft laser explained - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "xTool M2 color craft laser explained overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 8,
+        "opportunityScore": 90,
+        "priority": "P0",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "xTool M2 color craft laser",
+        "brand": "xTool",
+        "featureName": "xTool M2 color craft laser",
+        "keyword": "xTool M2 color craft laser tutorial",
+        "searchIntent": "tutorial",
+        "pageType": "tutorial",
+        "whyPossibleOpportunity": "New product and color craft angle may create fresh beginner search demand."
+      },
+      "allintitle": {
+        "query": "allintitle:\"xTool M2 color craft laser tutorial\"",
+        "count": 420,
+        "competition": "low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "xTool M2 color craft laser tutorial - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "xTool M2 color craft laser tutorial overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 8,
+        "opportunityScore": 90,
+        "priority": "P0",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "xTool M2 color craft laser",
+        "brand": "xTool",
+        "featureName": "xTool M2 color craft laser",
+        "keyword": "xTool M2 color craft laser for beginners",
+        "searchIntent": "beginner guide",
+        "pageType": "business_guide",
+        "whyPossibleOpportunity": "New product and color craft angle may create fresh beginner search demand."
+      },
+      "allintitle": {
+        "query": "allintitle:\"xTool M2 color craft laser for beginners\"",
+        "count": 420,
+        "competition": "low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "xTool M2 color craft laser for beginners - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "xTool M2 color craft laser for beginners overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 8,
+        "opportunityScore": 90,
+        "priority": "P0",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "xTool M2 color craft laser",
+        "brand": "xTool",
+        "featureName": "xTool M2 color craft laser",
+        "keyword": "xTool M2 color craft laser not working",
+        "searchIntent": "troubleshooting",
+        "pageType": "troubleshooting",
+        "whyPossibleOpportunity": "New product and color craft angle may create fresh beginner search demand."
+      },
+      "allintitle": {
+        "query": "allintitle:\"xTool M2 color craft laser not working\"",
+        "count": 1280,
+        "competition": "medium_low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "xTool M2 color craft laser not working - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "xTool M2 color craft laser not working overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 7,
+        "opportunityScore": 79,
+        "priority": "P1",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "xTool M2 color craft laser",
+        "brand": "xTool",
+        "featureName": "xTool M2 color craft laser",
+        "keyword": "xTool M2 color craft laser pricing",
+        "searchIntent": "pricing",
+        "pageType": "pricing",
+        "whyPossibleOpportunity": "New product and color craft angle may create fresh beginner search demand."
+      },
+      "allintitle": {
+        "query": "allintitle:\"xTool M2 color craft laser pricing\"",
+        "count": 1280,
+        "competition": "medium_low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "xTool M2 color craft laser pricing - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "xTool M2 color craft laser pricing overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 7,
+        "opportunityScore": 79,
+        "priority": "P1",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "xTool M2 color craft laser",
+        "brand": "xTool",
+        "featureName": "xTool M2 color craft laser",
+        "keyword": "xTool M2 color craft laser vs alternatives",
+        "searchIntent": "comparison",
+        "pageType": "comparison",
+        "whyPossibleOpportunity": "New product and color craft angle may create fresh beginner search demand."
+      },
+      "allintitle": {
+        "query": "allintitle:\"xTool M2 color craft laser vs alternatives\"",
+        "count": 84,
+        "competition": "very_low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "xTool M2 color craft laser vs alternatives - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "xTool M2 color craft laser vs alternatives overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 8,
+        "opportunityScore": 90,
+        "priority": "P0",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "LightBurn 2.1 Quick Nest",
+        "brand": "LightBurn",
+        "featureName": "LightBurn 2.1 Quick Nest",
+        "keyword": "LightBurn 2.1 Quick Nest explained",
+        "searchIntent": "feature explainer",
+        "pageType": "new_feature_explainer",
+        "whyPossibleOpportunity": "Software feature searches often need tutorials, explainers, and troubleshooting pages."
+      },
+      "allintitle": {
+        "query": "allintitle:\"LightBurn 2.1 Quick Nest explained\"",
+        "count": 1280,
+        "competition": "medium_low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "LightBurn 2.1 Quick Nest explained - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "LightBurn 2.1 Quick Nest explained overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 7,
+        "opportunityScore": 79,
+        "priority": "P1",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "LightBurn 2.1 Quick Nest",
+        "brand": "LightBurn",
+        "featureName": "LightBurn 2.1 Quick Nest",
+        "keyword": "LightBurn 2.1 Quick Nest tutorial",
+        "searchIntent": "tutorial",
+        "pageType": "tutorial",
+        "whyPossibleOpportunity": "Software feature searches often need tutorials, explainers, and troubleshooting pages."
+      },
+      "allintitle": {
+        "query": "allintitle:\"LightBurn 2.1 Quick Nest tutorial\"",
+        "count": 84,
+        "competition": "very_low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "LightBurn 2.1 Quick Nest tutorial - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "LightBurn 2.1 Quick Nest tutorial overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 8,
+        "opportunityScore": 90,
+        "priority": "P0",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "LightBurn 2.1 Quick Nest",
+        "brand": "LightBurn",
+        "featureName": "LightBurn 2.1 Quick Nest",
+        "keyword": "LightBurn 2.1 Quick Nest for beginners",
+        "searchIntent": "beginner guide",
+        "pageType": "business_guide",
+        "whyPossibleOpportunity": "Software feature searches often need tutorials, explainers, and troubleshooting pages."
+      },
+      "allintitle": {
+        "query": "allintitle:\"LightBurn 2.1 Quick Nest for beginners\"",
+        "count": 1280,
+        "competition": "medium_low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "LightBurn 2.1 Quick Nest for beginners - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "LightBurn 2.1 Quick Nest for beginners overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 7,
+        "opportunityScore": 79,
+        "priority": "P1",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "LightBurn 2.1 Quick Nest",
+        "brand": "LightBurn",
+        "featureName": "LightBurn 2.1 Quick Nest",
+        "keyword": "LightBurn 2.1 Quick Nest not working",
+        "searchIntent": "troubleshooting",
+        "pageType": "troubleshooting",
+        "whyPossibleOpportunity": "Software feature searches often need tutorials, explainers, and troubleshooting pages."
+      },
+      "allintitle": {
+        "query": "allintitle:\"LightBurn 2.1 Quick Nest not working\"",
+        "count": 84,
+        "competition": "very_low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "LightBurn 2.1 Quick Nest not working - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "LightBurn 2.1 Quick Nest not working overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 8,
+        "opportunityScore": 90,
+        "priority": "P0",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "LightBurn 2.1 Quick Nest",
+        "brand": "LightBurn",
+        "featureName": "LightBurn 2.1 Quick Nest",
+        "keyword": "LightBurn 2.1 Quick Nest pricing",
+        "searchIntent": "pricing",
+        "pageType": "pricing",
+        "whyPossibleOpportunity": "Software feature searches often need tutorials, explainers, and troubleshooting pages."
+      },
+      "allintitle": {
+        "query": "allintitle:\"LightBurn 2.1 Quick Nest pricing\"",
+        "count": 1280,
+        "competition": "medium_low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "LightBurn 2.1 Quick Nest pricing - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "LightBurn 2.1 Quick Nest pricing overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 7,
+        "opportunityScore": 79,
+        "priority": "P1",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "LightBurn 2.1 Quick Nest",
+        "brand": "LightBurn",
+        "featureName": "LightBurn 2.1 Quick Nest",
+        "keyword": "LightBurn 2.1 Quick Nest vs alternatives",
+        "searchIntent": "comparison",
+        "pageType": "comparison",
+        "whyPossibleOpportunity": "Software feature searches often need tutorials, explainers, and troubleshooting pages."
+      },
+      "allintitle": {
+        "query": "allintitle:\"LightBurn 2.1 Quick Nest vs alternatives\"",
+        "count": 420,
+        "competition": "low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "LightBurn 2.1 Quick Nest vs alternatives - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "LightBurn 2.1 Quick Nest vs alternatives overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 8,
+        "opportunityScore": 90,
+        "priority": "P0",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "LightBurn EZCad3 support",
+        "brand": "LightBurn",
+        "featureName": "LightBurn EZCad3 support",
+        "keyword": "LightBurn EZCad3 support explained",
+        "searchIntent": "feature explainer",
+        "pageType": "new_feature_explainer",
+        "whyPossibleOpportunity": "Niche software compatibility terms can be low competition."
+      },
+      "allintitle": {
+        "query": "allintitle:\"LightBurn EZCad3 support explained\"",
+        "count": 1280,
+        "competition": "medium_low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "LightBurn EZCad3 support explained - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "LightBurn EZCad3 support explained overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 7,
+        "opportunityScore": 79,
+        "priority": "P1",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "LightBurn EZCad3 support",
+        "brand": "LightBurn",
+        "featureName": "LightBurn EZCad3 support",
+        "keyword": "LightBurn EZCad3 support tutorial",
+        "searchIntent": "tutorial",
+        "pageType": "tutorial",
+        "whyPossibleOpportunity": "Niche software compatibility terms can be low competition."
+      },
+      "allintitle": {
+        "query": "allintitle:\"LightBurn EZCad3 support tutorial\"",
+        "count": 84,
+        "competition": "very_low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "LightBurn EZCad3 support tutorial - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "LightBurn EZCad3 support tutorial overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 8,
+        "opportunityScore": 90,
+        "priority": "P0",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "LightBurn EZCad3 support",
+        "brand": "LightBurn",
+        "featureName": "LightBurn EZCad3 support",
+        "keyword": "LightBurn EZCad3 support for beginners",
+        "searchIntent": "beginner guide",
+        "pageType": "business_guide",
+        "whyPossibleOpportunity": "Niche software compatibility terms can be low competition."
+      },
+      "allintitle": {
+        "query": "allintitle:\"LightBurn EZCad3 support for beginners\"",
+        "count": 1280,
+        "competition": "medium_low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "LightBurn EZCad3 support for beginners - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "LightBurn EZCad3 support for beginners overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 7,
+        "opportunityScore": 79,
+        "priority": "P1",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "LightBurn EZCad3 support",
+        "brand": "LightBurn",
+        "featureName": "LightBurn EZCad3 support",
+        "keyword": "LightBurn EZCad3 support not working",
+        "searchIntent": "troubleshooting",
+        "pageType": "troubleshooting",
+        "whyPossibleOpportunity": "Niche software compatibility terms can be low competition."
+      },
+      "allintitle": {
+        "query": "allintitle:\"LightBurn EZCad3 support not working\"",
+        "count": 84,
+        "competition": "very_low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "LightBurn EZCad3 support not working - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "LightBurn EZCad3 support not working overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 8,
+        "opportunityScore": 90,
+        "priority": "P0",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "LightBurn EZCad3 support",
+        "brand": "LightBurn",
+        "featureName": "LightBurn EZCad3 support",
+        "keyword": "LightBurn EZCad3 support pricing",
+        "searchIntent": "pricing",
+        "pageType": "pricing",
+        "whyPossibleOpportunity": "Niche software compatibility terms can be low competition."
+      },
+      "allintitle": {
+        "query": "allintitle:\"LightBurn EZCad3 support pricing\"",
+        "count": 1280,
+        "competition": "medium_low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "LightBurn EZCad3 support pricing - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "LightBurn EZCad3 support pricing overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 7,
+        "opportunityScore": 79,
+        "priority": "P1",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "LightBurn EZCad3 support",
+        "brand": "LightBurn",
+        "featureName": "LightBurn EZCad3 support",
+        "keyword": "LightBurn EZCad3 support vs alternatives",
+        "searchIntent": "comparison",
+        "pageType": "comparison",
+        "whyPossibleOpportunity": "Niche software compatibility terms can be low competition."
+      },
+      "allintitle": {
+        "query": "allintitle:\"LightBurn EZCad3 support vs alternatives\"",
+        "count": 420,
+        "competition": "low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "LightBurn EZCad3 support vs alternatives - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "LightBurn EZCad3 support vs alternatives overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 8,
+        "opportunityScore": 90,
+        "priority": "P0",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "laser engraving pricing calculator",
+        "brand": "Laser Business",
+        "featureName": "laser engraving pricing calculator",
+        "keyword": "laser engraving pricing calculator explained",
+        "searchIntent": "feature explainer",
+        "pageType": "new_feature_explainer",
+        "whyPossibleOpportunity": "High-utility business page that can later become a tool or lead magnet."
+      },
+      "allintitle": {
+        "query": "allintitle:\"laser engraving pricing calculator explained\"",
+        "count": 1280,
+        "competition": "medium_low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "laser engraving pricing calculator explained - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "laser engraving pricing calculator explained overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 7,
+        "opportunityScore": 79,
+        "priority": "P1",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "laser engraving pricing calculator",
+        "brand": "Laser Business",
+        "featureName": "laser engraving pricing calculator",
+        "keyword": "laser engraving pricing calculator tutorial",
+        "searchIntent": "tutorial",
+        "pageType": "tutorial",
+        "whyPossibleOpportunity": "High-utility business page that can later become a tool or lead magnet."
+      },
+      "allintitle": {
+        "query": "allintitle:\"laser engraving pricing calculator tutorial\"",
+        "count": 1280,
+        "competition": "medium_low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "laser engraving pricing calculator tutorial - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "laser engraving pricing calculator tutorial overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 7,
+        "opportunityScore": 79,
+        "priority": "P1",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "laser engraving pricing calculator",
+        "brand": "Laser Business",
+        "featureName": "laser engraving pricing calculator",
+        "keyword": "laser engraving pricing calculator for beginners",
+        "searchIntent": "beginner guide",
+        "pageType": "business_guide",
+        "whyPossibleOpportunity": "High-utility business page that can later become a tool or lead magnet."
+      },
+      "allintitle": {
+        "query": "allintitle:\"laser engraving pricing calculator for beginners\"",
+        "count": 84,
+        "competition": "very_low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "laser engraving pricing calculator for beginners - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "laser engraving pricing calculator for beginners overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 8,
+        "opportunityScore": 90,
+        "priority": "P0",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "laser engraving pricing calculator",
+        "brand": "Laser Business",
+        "featureName": "laser engraving pricing calculator",
+        "keyword": "laser engraving pricing calculator not working",
+        "searchIntent": "troubleshooting",
+        "pageType": "troubleshooting",
+        "whyPossibleOpportunity": "High-utility business page that can later become a tool or lead magnet."
+      },
+      "allintitle": {
+        "query": "allintitle:\"laser engraving pricing calculator not working\"",
+        "count": 1280,
+        "competition": "medium_low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "laser engraving pricing calculator not working - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "laser engraving pricing calculator not working overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 7,
+        "opportunityScore": 79,
+        "priority": "P1",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "laser engraving pricing calculator",
+        "brand": "Laser Business",
+        "featureName": "laser engraving pricing calculator",
+        "keyword": "laser engraving pricing calculator pricing",
+        "searchIntent": "pricing",
+        "pageType": "pricing",
+        "whyPossibleOpportunity": "High-utility business page that can later become a tool or lead magnet."
+      },
+      "allintitle": {
+        "query": "allintitle:\"laser engraving pricing calculator pricing\"",
+        "count": 84,
+        "competition": "very_low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "laser engraving pricing calculator pricing - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "laser engraving pricing calculator pricing overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 8,
+        "opportunityScore": 90,
+        "priority": "P0",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    },
+    {
+      "keyword": {
+        "rootKeyword": "laser engraving pricing calculator",
+        "brand": "Laser Business",
+        "featureName": "laser engraving pricing calculator",
+        "keyword": "laser engraving pricing calculator vs alternatives",
+        "searchIntent": "comparison",
+        "pageType": "comparison",
+        "whyPossibleOpportunity": "High-utility business page that can later become a tool or lead magnet."
+      },
+      "allintitle": {
+        "query": "allintitle:\"laser engraving pricing calculator vs alternatives\"",
+        "count": 420,
+        "competition": "low"
+      },
+      "serpResults": [
+        {
+          "position": 1,
+          "title": "laser engraving pricing calculator vs alternatives - forum discussion",
+          "url": "https://forum.example.com/thread",
+          "domain": "forum.example.com",
+          "snippet": "A discussion thread with partial answers and beginner questions.",
+          "resultType": "forum"
+        },
+        {
+          "position": 2,
+          "title": "laser engraving pricing calculator vs alternatives overview",
+          "url": "https://example.com/overview",
+          "domain": "example.com",
+          "snippet": "A general overview that does not include a step-by-step beginner workflow.",
+          "resultType": "organic"
+        },
+        {
+          "position": 3,
+          "title": "Official product support",
+          "url": "https://lightburnsoftware.com/",
+          "domain": "lightburnsoftware.com",
+          "snippet": "Official information that should be cited for version and feature details.",
+          "resultType": "official"
+        }
+      ],
+      "analysis": {
+        "serpWeaknessScore": 8,
+        "opportunityScore": 90,
+        "priority": "P0",
+        "contentGap": "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist.",
+        "recommendedAction": "Create a source-curated beginner guide as static HTML.",
+        "shouldCreate": true
+      }
+    }
+  ],
+  "articles": [
+    {
+      "title": "xTool M2 Color Craft Laser Explained",
+      "metaDescription": "A beginner-friendly, source-curated guide to xTool M2 color craft laser explained, including what to verify, what it means, and what to do next.",
+      "slug": "xtool-m2-color-craft-laser-explained",
+      "category": "Business",
+      "heroKicker": "Generated research guide",
+      "summary": "This guide explains xTool M2 color craft laser explained for beginners. It is a source-curated draft and does not claim hands-on testing.",
+      "updatedAt": "2026-05-29",
+      "keyword": "xTool M2 color craft laser explained",
+      "opportunityScore": 90,
+      "priority": "P0",
+      "sections": [
+        {
+          "id": "quick-answer",
+          "heading": "Quick answer",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "xTool M2 Color Craft Laser Explained is a topic worth covering because the search intent is specific and the current SERP appears to leave room for a clearer beginner explanation."
+            },
+            {
+              "type": "callout",
+              "title": "Editorial note",
+              "text": "This page is generated from public-source research. It should not be read as hands-on testing or official brand documentation."
+            }
+          ]
+        },
+        {
+          "id": "what-to-check",
+          "heading": "What beginners should check first",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "Confirm feature names, model names, and version numbers on official sources.",
+                "Check whether the advice depends on machine type, material, software version, or region.",
+                "Avoid buying decisions based on one article; compare official specs and support pages."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "opportunity",
+          "heading": "Why this page may have a search opportunity",
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Signal",
+                "Current note"
+              ],
+              "rows": [
+                [
+                  "Allintitle",
+                  "84 results (very_low)"
+                ],
+                [
+                  "SERP weakness",
+                  "8/10"
+                ],
+                [
+                  "Content gap",
+                  "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "next-steps",
+          "heading": "Next steps",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Before publishing this page at scale, replace mock sources with real official pages, release notes, support docs, or dated marketplace evidence."
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Is this xTool M2 color craft laser explained article based on hands-on testing?",
+          "answer": "No. Unless a page clearly includes a test log, Laser Hustle Pro treats generated pages as research summaries based on public sources."
+        },
+        {
+          "question": "Should beginners verify details elsewhere?",
+          "answer": "Yes. Machine settings, material compatibility, safety advice, software versions, and prices should be checked with official sources before acting."
+        }
+      ],
+      "sources": [
+        {
+          "title": "xTool official website",
+          "url": "https://www.xtool.com/"
+        },
+        {
+          "title": "Laser Hustle Pro editorial methodology",
+          "url": "https://laserhustlepro.com/methodology/"
+        }
+      ]
+    },
+    {
+      "title": "xTool M2 Color Craft Laser Tutorial",
+      "metaDescription": "A beginner-friendly, source-curated guide to xTool M2 color craft laser tutorial, including what to verify, what it means, and what to do next.",
+      "slug": "xtool-m2-color-craft-laser-tutorial",
+      "category": "Software",
+      "heroKicker": "Generated research guide",
+      "summary": "This guide explains xTool M2 color craft laser tutorial for beginners. It is a source-curated draft and does not claim hands-on testing.",
+      "updatedAt": "2026-05-29",
+      "keyword": "xTool M2 color craft laser tutorial",
+      "opportunityScore": 90,
+      "priority": "P0",
+      "sections": [
+        {
+          "id": "quick-answer",
+          "heading": "Quick answer",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "xTool M2 Color Craft Laser Tutorial is a topic worth covering because the search intent is specific and the current SERP appears to leave room for a clearer beginner explanation."
+            },
+            {
+              "type": "callout",
+              "title": "Editorial note",
+              "text": "This page is generated from public-source research. It should not be read as hands-on testing or official brand documentation."
+            }
+          ]
+        },
+        {
+          "id": "what-to-check",
+          "heading": "What beginners should check first",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "Confirm feature names, model names, and version numbers on official sources.",
+                "Check whether the advice depends on machine type, material, software version, or region.",
+                "Avoid buying decisions based on one article; compare official specs and support pages."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "opportunity",
+          "heading": "Why this page may have a search opportunity",
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Signal",
+                "Current note"
+              ],
+              "rows": [
+                [
+                  "Allintitle",
+                  "420 results (low)"
+                ],
+                [
+                  "SERP weakness",
+                  "8/10"
+                ],
+                [
+                  "Content gap",
+                  "Top results do not combine a beginner explanation, source notes, cautions, and next-step checklist."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "next-steps",
+          "heading": "Next steps",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Before publishing this page at scale, replace mock sources with real official pages, release notes, support docs, or dated marketplace evidence."
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Is this xTool M2 color craft laser tutorial article based on hands-on testing?",
+          "answer": "No. Unless a page clearly includes a test log, Laser Hustle Pro treats generated pages as research summaries based on public sources."
+        },
+        {
+          "question": "Should beginners verify details elsewhere?",
+          "answer": "Yes. Machine settings, material compatibility, safety advice, software versions, and prices should be checked with official sources before acting."
+        }
+      ],
+      "sources": [
+        {
+          "title": "xTool official website",
+          "url": "https://www.xtool.com/"
+        },
+        {
+          "title": "Laser Hustle Pro editorial methodology",
+          "url": "https://laserhustlepro.com/methodology/"
+        }
+      ]
+    }
+  ]
+}

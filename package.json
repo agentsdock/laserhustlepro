@@ -1,0 +1,12 @@
+{
+  "name": "laserhustlepro",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node tools/content_pipeline.mjs",
+    "generate:mock": "node tools/content_pipeline.mjs --mock",
+    "make:hero": "node tools/make_hero_asset.mjs",
+    "serve": "python3 -m http.server 4173"
+  }
+}
