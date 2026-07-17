@@ -19,6 +19,26 @@
       "updatedAt": "2026-05-29",
       "opportunityScore": 90,
       "priority": "P0"
+    },
+    {
+      "title": "Laser Engraving Pricing Calculator for Beginners",
+      "slug": "laser-engraving-pricing-calculator",
+      "metaDescription": "A beginner-friendly laser engraving pricing calculator framework covering materials, labor, machine time, overhead, margin, and break-even thinking.",
+      "category": "Business",
+      "keyword": "laser engraving pricing calculator",
+      "updatedAt": "2026-07-18",
+      "opportunityScore": 78,
+      "priority": "P1"
+    },
+    {
+      "title": "AI Prompts for Laser Engraving Designs",
+      "slug": "ai-prompts-for-laser-engraving-designs",
+      "metaDescription": "Beginner-friendly AI prompt patterns for laser engraving design ideas, with SVG workflow cautions, vector file notes, and product prompt examples.",
+      "category": "AI Workflow",
+      "keyword": "AI prompts for laser engraving designs",
+      "updatedAt": "2026-07-18",
+      "opportunityScore": 76,
+      "priority": "P1"
     }
   ]
 }
